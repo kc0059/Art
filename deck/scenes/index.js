@@ -1,0 +1,13 @@
+import { workshop } from './workshop.js';
+import { paddy } from './paddy.js';
+import { river } from './river.js';
+import { forest } from './forest.js';
+import { rail } from './rail.js';
+import { gorge } from './gorge.js';
+import { houses } from './houses.js';
+import { lagoon } from './lagoon.js';
+import { tea } from './tea.js';
+import { ridge } from './ridge.js';
+import { lanterns } from './lanterns.js';
+import { finale } from './finale.js';
+export const SCENES = [workshop, paddy, river, forest, rail, gorge, houses, lagoon, tea, ridge, lanterns, finale];
