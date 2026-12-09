@@ -1,0 +1,22 @@
+{
+  "name": "cinematic-deck-keypoints",
+  "title": "一隻紙鳥的導覽：Cinematic Deck 重點",
+  "lang": "zh-Hant",
+  "card": {
+    "title": "一隻紙鳥的導覽",
+    "sub": "Cinematic Deck 的六個重點",
+    "credit": "Made with Cinematic Deck",
+    "creditHref": "https://github.com/romanticamaj/cinematic-deck"
+  },
+  "slide": {
+    "lesson": "重點 {n}",
+    "footer": "一隻紙鳥的導覽　·　Cinematic Deck 的六個重點",
+    "refs": "參考資料"
+  },
+  "lint": { "minScenes": 3, "maxScenes": 15 },
+  "music": {
+    "level": 0.8,
+    "loops": { "desk": "workshop", "paddy": "paddy", "river": "paddy", "rail": "forest", "gorge": "gorge", "lanterns": "lanterns", "finale": "finale" },
+    "stingers": { "lanterns-release": "lanterns:1" }
+  }
+}

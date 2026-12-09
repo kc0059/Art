@@ -6,3 +6,4 @@ node_modules/
 engine/vendor/fonts/*.ttf
 verify-out/
 codex-log*.txt
+keypoints/build/

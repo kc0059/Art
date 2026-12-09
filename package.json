@@ -13,6 +13,8 @@
     "e2e": "python -X utf8 -I tools/e2e-slides.py docs/index.html",
     "perf": "node tools/perf-run.mjs gpu",
     "perf:igpu": "node tools/perf-run.mjs igpu",
-    "art": "node tools/art.mjs"
+    "art": "node tools/art.mjs",
+    "build:keypoints": "python3 -X utf8 -I engine/tools/build.py keypoints 1.0.0 && node -e \"require('fs').mkdirSync('docs/keypoints',{recursive:true});require('fs').copyFileSync('keypoints/build/cinematic-deck-keypoints_v1.0.0.html','docs/keypoints/index.html')\"",
+    "lint:keypoints": "node tools/lint-keypoints.mjs"
   }
 }
