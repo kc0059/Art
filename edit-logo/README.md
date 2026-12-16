@@ -9,7 +9,7 @@
 | `edit-03-swiss-*.svg` | 03 Swiss 瑞士網格：全大寫寬字距 EDIT. |
 | `edit-04-hairline-*.svg` | 04 Hairline 極細對比：2 單位髮絲線＋窄比例 |
 | `edit-04-monogram-*.svg` | 04 延伸的「E.」方形圖記 |
-| `edit-05-purist-*.svg` | 05 Purist 純粹主義：極寬全大寫，句點收進 T 右臂下方 |
+| `edit-05-purist-*.svg` | 05 Purist 純粹主義：統一字寬、均分字距的全大寫，句點放回字尾 |
 | `edit-05-purist-mixed-*.svg` | 05 同款處理的「Edit.」大小寫版 |
 
 座標系統：大寫高 = 100 單位，x 高 = 70（方案 04 為 60），句點皆為正圓、坐在基線上。
